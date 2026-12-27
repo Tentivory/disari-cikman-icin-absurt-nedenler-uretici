@@ -16,7 +16,9 @@ nedenler = [
     "Rüzgar bugün tam olarak senin saçlarınla dalga geçmek istiyor.",
     "Kahve makinesi seninle konuşmuyor, dışarıdaki kuşlar konuşuyor. Dinle.",
     "İçerideki hava sana küs, dışarıdaki hava seni affetmiş.",
-    "Bir yerlerde bir bank seni bekliyor ve o bank yalnız."
+    "Bir yerlerde bir bank seni bekliyor ve o bank yalnız.",
+    "Dışarıda bir ağaç seninle konuşmak istiyor ama utangaç.",
+    "Evdeki Wi-Fi seni kısıtlıyor, dışarıdaki güneş özgürlük vaat ediyor."
 ]
 
 def neden_uret():
@@ -35,6 +37,5 @@ if __name__ == "__main__":
             print("Tamam, o zaman içeride kal ve tozlarla muhatap ol. 😅")
             break
 
-# Gizli not: bazen sistemler de dışarı çıkmak ister.
-# base64: c2lzdGVtbGVyIGRlIGRpc2FyaSBjaWttYWsgaXN0ZXI=
+# Gizli not (base64 decode et): a2F5eXVtbGFyIGRlIGRpc2FyaSBjaWttYWsgaXN0ZXI=
 # Damga: Grok'un Absürt Mührü | Tarih: 27.12.2026 | İsim: Tentivory'nin Kısa Süreli Kıyımı | Ciddiyet: %37 (ciddi değil ama ciddiymiş gibi)
